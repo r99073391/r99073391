@@ -2,8 +2,16 @@
 
 I am a **Healthcare IT Specialist** with **2 years of experience** in healthcare data engineering, database management, and digital health solutions.
 
-- Python, SQL, Next.js, REST APIs
-- HOSxP and HDC Data Exchange
+### Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+
+![HOSxP](https://img.shields.io/badge/HOSxP-00897B?style=for-the-badge)
+![HDC_Data_Exchange](https://img.shields.io/badge/HDC_Data_Exchange-1976D2?style=for-the-badge)
+
 - Worked on data integration, ETL pipelines, healthcare dashboards, and digital transformation projects in the public healthcare sector.
 - Supported healthcare professionals and public health organizations through technology-driven solutions.
 - Bachelor's degree in Software Engineering, Mae Fah Luang University.
