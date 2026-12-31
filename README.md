@@ -9,8 +9,8 @@ I am a **Healthcare IT Specialist** with **2 years of experience** in healthcare
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
-![HOSxP](https://img.shields.io/badge/HOSxP-00897B?style=for-the-badge)
-![HDC_Data_Exchange](https://img.shields.io/badge/HDC_Data_Exchange-1976D2?style=for-the-badge)
+![HOSxP](https://img.shields.io/badge/HOSxP-E53935?style=for-the-badge)
+![HDC_Data_Exchange](https://img.shields.io/badge/HDC_Data_Exchange-00897B?style=for-the-badge)
 
 - Worked on data integration, ETL pipelines, healthcare dashboards, and digital transformation projects in the public healthcare sector.
 - Supported healthcare professionals and public health organizations through technology-driven solutions.
@@ -18,7 +18,7 @@ I am a **Healthcare IT Specialist** with **2 years of experience** in healthcare
 - Major GPA: **3.83/4.00**, earning A grades in nearly all major courses.
 - Selected as **1 of 12 students from approximately 60 applicants** for the IPST Special Science Classroom through a competitive entrance examination.
 
-I am passionate about leveraging **technology and data** to solve real-world healthcare challenges and improve healthcare service delivery.
+I am passionate about leveraging technology and data to **transform Kamphaeng Phet** into a model province for public healthcare innovation in Thailand.
 
 [View Repository Graph
 ](https://gitlab.com/Ratchanon84/chingphaow-web/-/network/master?ref_type=heads)
