@@ -8,7 +8,7 @@ I am a **Data Engineer** with **2 years of experience** in healthcare data engin
 ![SQL](https://img.shields.io/badge/SQL-D97228?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-D9A404?style=for-the-badge)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge)
 
 
 - Worked on data integration, ETL pipelines, healthcare dashboards, and digital transformation projects in the public healthcare sector.
