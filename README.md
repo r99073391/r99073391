@@ -1,16 +1,15 @@
-# Healthcare IT Specialist
+# About me
 
-I am a **Healthcare IT Specialist** with **2 years of experience** in healthcare data engineering, database management, and digital health solutions.
+I am a **Data Engineer** with **2 years of experience** in healthcare data engineering, database management, and digital health solutions.
 
 ### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![HOSxP](https://img.shields.io/badge/HOSxP-FF0000?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-D97228?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-D9A404?style=for-the-badge)
 
-![HOSxP](https://img.shields.io/badge/HOSxP-E53935?style=for-the-badge)
-![HDC_Data_Exchange](https://img.shields.io/badge/HDC_Data_Exchange-00897B?style=for-the-badge)
 
 - Worked on data integration, ETL pipelines, healthcare dashboards, and digital transformation projects in the public healthcare sector.
 - Supported healthcare professionals and public health organizations through technology-driven solutions.
